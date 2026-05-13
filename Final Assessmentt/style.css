@@ -1,0 +1,308 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #0d0d0d;
+  color: #f0f0f0;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 30px;
+  background: #0a0a0a;
+  border-bottom: 3px solid #cc0033;
+}
+
+.logo {
+  color: #cc0033;
+  font-size: 28px;
+  letter-spacing: 3px;
+}
+
+nav a {
+  color: #ddd;
+  margin: 0 8px;
+  text-decoration: none;
+  padding: 6px 12px;
+  border: 1px solid #cc0033;
+  font-size: 14px;
+}
+
+nav a:hover {
+  background: #cc0033;
+  color: #000;
+}
+
+.hero {
+  height: 500px;
+  display: flex;
+  align-items: center;
+  padding: 40px;
+  background: url("red.jpg") center/cover no-repeat;
+  position: relative;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.7);
+}
+
+.hero-text {
+  position: relative;
+  z-index: 2;
+}
+
+.hero-text h2 {
+  font-size: 40px;
+  color: #fff;
+}
+
+.hero-text .red {
+  color: #cc0033;
+}
+
+.hero-text p {
+  color: #aaa;
+  margin-bottom: 20px;
+  font-size: 18px;
+}
+
+.btn {
+  padding: 10px 24px;
+  text-decoration: none;
+  display: inline-block;
+  margin-right: 10px;
+  font-size: 14px;
+}
+
+.btn.red {
+  background: #cc0033;
+  color: #fff;
+  border: 2px solid #cc0033;
+}
+
+.btn.red:hover {
+  background: #ff0044;
+}
+
+.btn.dark {
+  border: 2px solid #555;
+  color: #fff;
+}
+
+.btn.dark:hover {
+  border-color: #cc0033;
+  color: #cc0033;
+}
+
+.section {
+  padding: 40px 30px;
+}
+
+.section.dark {
+  background: #111;
+}
+
+.section h2 {
+  font-size: 26px;
+  margin-bottom: 25px;
+  border-left: 4px solid #cc0033;
+  padding-left: 12px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+.card {
+  background: #1a1a1a;
+  overflow: hidden;
+}
+
+.card:hover {
+  outline: 2px solid #cc0033;
+}
+
+.game-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+}
+
+.game-card h3 {
+  padding: 10px 12px 5px;
+  font-size: 16px;
+}
+
+.genre {
+  padding: 0 12px 12px;
+  color: #cc0033;
+  font-size: 13px;
+}
+
+.card.small {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+}
+
+.card.small img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+}
+
+.card.small p {
+  font-size: 14px;
+}
+
+.community {
+  text-align: center;
+  padding: 50px 30px;
+  background: #0a0a0a;
+  border-top: 3px solid #cc0033;
+  border-bottom: 3px solid #cc0033;
+}
+
+.community h2 {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.community p {
+  color: #aaa;
+  margin-bottom: 25px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #080808;
+  color: #555;
+  font-size: 13px;
+}
+
+/* Contact Page Styles */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.contact-info h2 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.contact-info .underline {
+  width: 60px;
+  height: 4px;
+  background: #cc0033;
+  margin-bottom: 20px;
+}
+
+.contact-info p {
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.info-item .icon {
+  width: 40px;
+  height: 40px;
+  border: 1px solid #cc0033;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #cc0033;
+  font-size: 18px;
+  border-radius: 4px;
+}
+
+.info-item div strong {
+  display: block;
+  margin-bottom: 3px;
+}
+
+.info-item div span {
+  font-size: 14px;
+}
+
+.contact-form {
+  padding: 30px;
+  border-radius: 8px;
+  border: 1px solid #333;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 15px;
+  border: 1px solid #444;
+  font-size: 14px;
+  border-radius: 4px;
+  box-sizing: border-box;
+  background: transparent;
+  color: inherit;
+}
+
+.contact-form textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.contact-form button {
+  width: 100%;
+  padding: 14px;
+  background: #cc0033;
+  color: #fff;
+  border: none;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 4px;
+  text-transform: uppercase;
+}
+
+.contact-form button:hover {
+  background: #ff0044;
+}
+
+.social-bar {
+  text-align: center;
+  padding: 30px;
+  margin-top: 40px;
+  border-top: 3px solid #cc0033;
+}
+
+.social-bar a {
+  margin: 0 15px;
+  font-size: 20px;
+  text-decoration: none;
+  color: inherit;
+}
+
+@media (max-width: 768px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}
